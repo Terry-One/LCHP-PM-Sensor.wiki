@@ -1,1 +1,1 @@
-sdf
+![Product Poster/Flyer](https://github.com/Terry-One/LCHP-PM-Sensor/blob/main/Documents/LCHPPMS_POSTER.pdf)
